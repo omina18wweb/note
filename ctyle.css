@@ -1,0 +1,143 @@
+/* === Umumiy sahifa === */
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  margin: 0;
+  padding: 0;
+  color: #333;
+  display: flex;
+}
+
+/* === Konteyner === */
+.container {
+  max-width: 500px;
+  margin: 40px 60px;
+  background-color: #d51212;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(229, 229, 229, 0.05);
+  padding:30px;
+  height:900px
+  ;
+}
+
+/* === Sarlavha === */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  color: #f5f0f0;
+}
+#notesList{
+  display: grid;
+  grid-template-columns: repeat(3,auto);
+}
+
+/* === Textarea === */
+textarea {
+width: 60%;
+  height: 140px;
+  padding: 15px;
+  font-size: 16px;
+  border:none;
+  border-radius: 10px;
+  resize: none;
+  display: flex;
+  margin: 0 auto;
+  color: rgb(9, 7, 7);
+  background-color: white;
+ 
+
+  margin-bottom: 20px;
+  box-sizing: border-box;
+} 
+
+textarea:focus {
+  border-color: #7b7c7d;
+  outline: none;
+}
+
+/* === Saqlash tugmasi === */
+button {
+  background-color: #e80b13;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 0 auto 40px auto;
+}
+
+button:hover {
+  background-color: #ea0621;
+}
+
+/* === Eslatmalar sarlavhasi === */
+h2 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  color: #fbf9f9;
+  text-align: center;
+}
+
+/* === Kartalar panjarasi === */
+.notes-grid {
+grid-gap: 20px;
+}
+
+/* === Har bir eslatma — card === */
+.note-card {
+  background-color: #f7fbff;
+
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  white-space: pre-wrap;
+  width: 300px;
+  height: 200px;
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+}
+
+.note-card p {
+  margin:20px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* === Responsivlik === */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  textarea {
+    height: 120px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+.delete-btn{
+  font-size: 40px;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+  position: relative;
+  top: -50px;
+  left: 110px;
+  border-radius: 50%;
+  width: 15px;
+  height: 50px;
+  color: white;
+  
+}
